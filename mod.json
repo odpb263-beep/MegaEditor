@@ -1,0 +1,12 @@
+{
+  "geode": "5.11.2",
+  "gd": {
+    "win": "2.2081",
+    "android": "2.2081"
+  },
+  "id": "chatgpt.megaeditor",
+  "name": "Mega Editor",
+  "version": "v1.0.0",
+  "developer": "ChatGPT",
+  "description": "An expanded toolkit for the Geometry Dash level editor."
+}
